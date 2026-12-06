@@ -1,25 +1,13 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="3531762195" tvg-name="S-SPORT 1 UHD (1)" group-title="Turkey",S-SPORT 1 UHD (1)
-http://185.156.74.190:8008/sunshine/-yAlvTVJm5CpYSumq07ox7eH1ujw7lJyrDQy3bSxvKkgpkExEjO0hZuIMbUvj9nlkBtoqO-SBP2EYa5GCfxU-DGzZv3yDAGHUHulGlQHZ1RnUpdAibsKVD9H1HTytnGTGHMxALldD_K2iibiMt21plzdLoqtYzBTHV0oTQIGjLOqTBeVBoRoa61opRelX4mfpt5nxViJxw-8yGVQV3YLtWbhgxg75XTN_kJTuN6NApxCACvfykOW5OXzqWclmPkk/hls/index.m3u8
-#EXTINF:-1 tvg-id="1183409452" tvg-name="S-SPORT 2 HD (1)" group-title="Turkey",S-SPORT 2 HD (1)
-http://109.205.187.47:8008/sunshine/64LbnZiM5M3P6OEYR7NfQBz6rmwcYuO1gx88Ixj8zTKE9BJEfp7cNJV9oqBzUjC7Kc9-jYprOVhXhI2Xv-n0kyVZmHoqOP9QDzsCopiVFov6wsqE86L8-y2zldiowB6dh_uTwMP4cpnUV804IGaQoXxdikU086mNLns0-vgv-2scCPXO3HS8JibUyqZM2V23NgqO-Ix7Rwk9jlBY-AJk9GNbflhLc52F8yRnFRoK9xvGnwivla-yM4uAtBTVUsOf/hls/index.m3u8
-#EXTINF:-1 tvg-id="3943651030" tvg-name="S-SPORT 2 UHD (1)" group-title="Turkey",S-SPORT 2 UHD (1)
-https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/EiScX4r6dISJv0YOzh3L93iETwgYTOQgY0-KueDhzLyZ4P7f2_NnCL-ZKUwWT51WtXF7BgOeqc7Is4VQX6IbjdChW9V7B7cpaxio6ksqidCtuR3f-zu_hPWYjFtTaBCwUw9r6F56Xshyn3HS_FKWnuI-5TywCa5N3kcp7enGPsSzRiXOBU5mk6OqNiWgSg-P5w55QOPdB--CPYcTlF_r9CsWH25WmVt1hp73DfjxKo_eDdOmp8TWWChebsGZZ4Hh/hls/index.m3u8
-#EXTINF:-1 tvg-id="919993168" tvg-name="S-SPORT HD (1)" group-title="Turkey",S-SPORT HD (1)
-https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/3RHhVTWyUQDmw9-IO_R7xJMCW71p4PKjg2WXuO5bPhKodvQF-x0ooMtct3wKO8wo7ja7CzWzjx68MZ2b3XADhmrSW8daa79sMQuaIejAQWYL283a8pn39roxqDwqq11U4GJgSKPtPEPrObJfTTwHcet-iQa7WXkBZJnpawVkExt1rALVqzYW--4KKUhg-eOBAkeKbFiwjX2menCHn9EXdi9APf1gUkDb2mc7_MKh94SKTY6Dh1hZs9sMKvTMpOH0/hls/index.m3u8
-#EXTINF:-1 tvg-id="3526620942" tvg-name="S-SPORT PLUS 1 MACZAMANI (1)" group-title="Turkey",S-SPORT PLUS 1 MACZAMANI (1)
-http://31.43.191.154:8008/sunshine/YGOLoQcQu6uhn42mIP30Ee8HdExfKAdSnTlgs-44jVDD9yovo9VCjLGC4dCEt3s_5vhmEmDxJZcw8dXrHjHcrlFMQflWYkNExw2rO_1E1MePyHh51JaL76iLKtIe20wE5iIrZnRpT_6aX3oNuoqUmGbsHvUtwfFCdxxm3FGZ66O8Q52CYTA0bGc__2YOf38ujlAYCTOnMb3Rfy-50YjgsBaLImjCDyaIPdWd-6radJAy8mJKSfQ7nwTP4k5S5Rg_/hls/index.m3u8
-#EXTINF:-1 tvg-id="3276709239" tvg-name="S-SPORT PLUS 2 MACZAMANI (1)" group-title="Turkey",S-SPORT PLUS 2 MACZAMANI (1)
-http://185.244.37.56:8008/sunshine/NUckT2A_XDAX6SthS2rgub5pO7CXNaFy9b7PLv-o4xjTHkDuVFoUw-C0gkdahOVpjgdl8aWI1ATV3pFF2eEgwNsd0FhysdviNUllNAJrl0Sd3NBl8LZhM83qqXsxBjM57_eqz-YLP2Gmxw59L0CLPCuwDCmWRm2bxbgVjsHyfNTerkdIaWS19mCT7DKjOcdauPZx4WFwL098XRAofm4wYSs-PT6DWEwDjDQLrGkb_oZKqkx1ajlRT28JV6WJH77d/hls/index.m3u8
-#EXTINF:-1 tvg-id="2058700447" tvg-name="S-SPORT PLUS 3 MACZAMANI (1)" group-title="Turkey",S-SPORT PLUS 3 MACZAMANI (1)
-http://109.205.187.47:8008/sunshine/Z6PaASTy_ghGR9UirF_SYiYrFBsx2bgMOkW-ZQ7F36Qmmrq_XQg2DFGsSZu95X63zlDNXY_k7H4elP92V0_m5z3ljekAojtFbC9s8QUC8-nz4pM84KC6rDPKBNeLf2T-tMfBdORQ0JvYBgcpso2n8cKthjIUHbG-7VwmPnrLEeZuQMEBFWfIJ5WuWgqF6d6IS8p5w5J75v-E01NKgK7nzMl4mO2IYh6_majtf2zE6WpHKkr0d4ipc17Va-_rsdde/hls/index.m3u8
-#EXTINF:-1 tvg-id="4036046219" tvg-name="S-SPORT PLUS FHD (1)" group-title="Turkey",S-SPORT PLUS FHD (1)
-http://109.205.187.150:8008/sunshine/pfhzbl1n4SwnE7Ph9SSgPeNuxJHlntlGkyprjiye6aV2SZ-1E7qeh9ts2LQ0LsEE0G6zstVcO8rLsCl4UAH8acfuW1x8-LDjrQphGXu4--TIGI1vuealldq_bNONwW7Qx2x6kwegUZjRzGdWGQdHAYxxXLhYcVZQcWeHo0Vm0ciQr91rVwRybzPuOkfRnz1a28ZVi3nD5Grux2VKKv88NRLQHXxnlzb2Yi9mS3Nra4aoeaPjhWu7AKCCBR7Pph-l/hls/index.m3u8
-#EXTINF:-1 tvg-id="2559756791" tvg-name="S-SPORT+1 MAC SAATI (1)" group-title="Turkey",S-SPORT+1 MAC SAATI (1)
-https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/gKk_RrPgkTCAY8KYjVw_yBTEtCulbCBzWXDyRe3Dc1WSxyv29C-nuOPhts1TWaoEy-nikdmNq9YGlkf0dP_YboO0eal9JNsPNUpmzDc-3VMGsLl1fMID365H-eZafz6tvk2wRfv5Pfyt9DnbkkDYzoFwm2kfoKgWT_gGPk_N7Ji0qV8V3UMH9KKFiKY2lsFSDvV4w5EOcFxO0DjhVEPwfKbvJE6Vi-iejwDwV51jraFD90X74sU20FwemQmFYq9v/hls/index.m3u8
-#EXTINF:-1 tvg-id="2314183566" tvg-name="S-SPORT+2 MAC SAATI (1)" group-title="Turkey",S-SPORT+2 MAC SAATI (1)
-http://138.226.249.33:8008/sunshine/wZPubXC2YVpb9elO5Pi5_xnHjSn5ljgiXVh8708zAZABg3Rzyz-CprR85c07IwBkMuCWcoJ_AyVemoV0q4lL6Eu2b4VrRsxgWFLJ-iwYdyRbgbCVR-CrdPdiVX0PFJRLCB8vftXVbQfHdGm5O7zTC-E1PrLpp3iQlOTH0FVsc_w1qEvL06NbCFI5TXpTuAcSvK_JDy2NhmrLf6KVI31vogMzsOC7OPdiCMwSWtY1tm-AN0gOhMEmUZAVo0OkCs6L/hls/index.m3u8
-#EXTINF:-1 tvg-id="320290523" tvg-name="S-SPORTS 1 SD (1)" group-title="Turkey",S-SPORTS 1 SD (1)
-http://31.43.191.140:8008/sunshine/3r0h2ys5eh2nW7JYaps8W2m9qgS9PTHynCIvYpVGCuTLbgcU8CB1jkMkwkLE9UAVQqg7lDWknfEkWA9tCuK-Li7xmIQGNkeTnGPEoQBvqxqc06csPEdYT-Xhg2xxtv9S47Eynbw8ynJnfCSKqD8wyaaLjgqBor9GFgCjCWvTsuz4gemPO7KengxeH3LB-soUMQfKptJ8foq_85yYfkhYGnk-XK8BRK0cSgsmLy0T9Stf35kDk3sW24QFi0x_M9tc/hls/index.m3u8
-#EXTINF:-1 tvg-id="2643999032" tvg-name="S-SPORTS 2 SD (1)" group-title="Turkey",S-SPORTS 2 SD (1)
-http://31.43.191.202:8008/sunshine/k-kSG4bWLEZ30mBySAVLQJMbZN__WR2uedBtLtwdVtMhXv_yKavkCDMAjBax4uqE5FQ78ao7IF0qX_CB9O6Ie2JiyrvotdjkmnNTkYJngCMjttgYDppjT82q8aG-pVdSNuL3YXVtdSqrq-JwsHQ_Cp0v-7leHkS8wK80VFaEBHAvZPikM1Sls94NxUPPdCt2Mr1H9C2kQ7KbkR21AX7-xloqBh6ZjcfMQAir-GHtc4MGlZS3GF2qGUCJ1t12s3-0/hls/index.m3u8
+#EXTINF:-1 tvg-id="184486327" tvg-name="TABII SPOR (6)" group-title="Turkey",TABII SPOR (6)
+https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/BfGqE_2A3iliN3USXJi0hl4bamJg0xR78Hq2d7zjToca0y6bVeMo-dM5z7gFahEfBk8cKZ_23mEPNWVpY2-3sdHPE0dQRPmAwphJvbACb8YhcRMK2rbx2w5aJxD5WcBl4eSCEfxkpQYM-4SU_0BIrxiq-6yp1f6KF1MVtTes9WQabIO09qo48EXh0DLPG6iz-Z42sNcF-mA2U3PBavfTBdh3bECOX12GDQoQg3E24uhzPtbrjh2CgMxst-PROrZQ/hls/index.m3u8
+#EXTINF:-1 tvg-id="1097795141" tvg-name="TABII SPOR 1 (6)" group-title="Turkey",TABII SPOR 1 (6)
+https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/-SQk6WlRVFc3cZWDW1h4zqy2Dg1C_34WX9ghnLB_FGTE0eqhHRryJN3c1bu3dCzGXolx0_dMgZ27XxIEUOafG6qy8qz9rwMpPG5K8d5UQzFZpeePNw70klirZPbqKin036d3EDsCEzRz9cKON5DX9mH2OWDSwbe2Ghb12ytDi8ifF0Zn2OBbHxY76yNzoWEa5OFvPBTZRnrlwQWLF1rfjZfe1aptU3zqSNV7xig0yg9PhPZ83DM6E6MP-7KNiXBx/hls/index.m3u8
+#EXTINF:-1 tvg-id="3665914763" tvg-name="TABII SPOR 1 720P (1)" group-title="Turkey",TABII SPOR 1 720P (1)
+http://31.43.191.140:8008/sunshine/QhVrF-WhwJE-PTCcFryHt086HxUb-9wREtfMJ7k5wj7XaK9Zm8T1Wx_snKQvN4tBwiRIjq1LyYNVnrw9dkgmLt6R3eg5b2hVeKObu6NsC129SFmwg-uAY8dHUuniLCffaN6EXxXKJ6GyOqeUgSCOaZF1myc5_CDcqmW4AIaMF2lMbwbIi1zjFmvWN9NWXOBmaNDqLq5Yqnynd5UwerusoQBZWQo4vm8pMnMlvR6ZGeGGN9OnrUPPSB3vIyJAql5c/hls/index.m3u8
+#EXTINF:-1 tvg-id="2307885365" tvg-name="TABII SPOR 4 (6)" group-title="Turkey",TABII SPOR 4 (6)
+http://31.43.191.154:8008/sunshine/pA9-32-e7jBdUZ4i9YEM2mK6joPcs9oYSKLneQcSzIOBt2PO32K94ii36WOCHtMh1IwWr05MomE9Z9cne92Mj7MxXzFxLHtEfgA3skgSP7kDreFWBdPImOq5fncFFzdIr8kM4E3-cNV3msH77oPQCyaF4IZBPeruqxnfVTLSGDiJ63NVbjpvinMMDcwuMxYHjNem3lVIJJWgL58UKtmSj7bHBAyw4Sq75dTox1RL9Pi9ayXMhkg6DWmDYW6aPhO5/hls/index.m3u8
+#EXTINF:-1 tvg-id="3035603077" tvg-name="TABII SPOR 5 (6)" group-title="Turkey",TABII SPOR 5 (6)
+http://138.226.249.33:8008/sunshine/02zWH43du6RuRAkbtQGcLQcfaKmUgdEMZ4iI31FS-1w320BET8u11hc9MCwyGnDDumNN-V57n1q6932WcN0zPiHj13_6d7oEhiHx7s2OCLAOfWTzQm1FpfgbVJ2lEupzSGfzP_SQPbnqp_lZt9PRLVQ0Rqt2DR7wipnB3u_UuNaqCwL56ZBXuc4AZHqQqwpq5Rej4lbsY7BaUaqsbyKNJ2qh_iR_uDhpwulYqTu-KZRNz6Ul-G8FTVNbtfHQgi-l/hls/index.m3u8
+#EXTINF:-1 tvg-id="4082096725" tvg-name="TABII SPOR 6 (6)" group-title="Turkey",TABII SPOR 6 (6)
+http://185.244.37.56:8008/sunshine/gCiavQWR4PGDMYdljeplfdtaM1D_SnvWJ9CzphSii4nufrXU9ToJamujKHMbyFIIvgvu9Lx6U8hIxRpkts3HmtCXZcs4VOkI4fasV3gphprMAGgZz6csb0tAyqOcrgylNe8YWolUTz-RQWx1znzbRS1uk_itRHgVswutQfrXgDXWn2ylBUAq2bZKztHotOLcw-Bv2e-JKThencEzv7E7IGqyd8aiGkINTRZRVNDLvOG_gJmbdEyqLwmhP4rdegcx/hls/index.m3u8
