@@ -1,19 +1,205 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="1762199258" tvg-name="4K TR: TRT 1 HD (1)" group-title="Turkey",4K TR: TRT 1 HD (1)
-http://185.244.37.56:8008/sunshine/HUNEFdJxTx4M6WUV6zr56slyd9Bu4vNwvZ19ZvQ4t6nFwh90pmLEOBtV2jNJ_-ifKDgeQicSA0kcMZzGmS-80Nx-uMCBAezIYRLXho21p-dz0AdEYaSqVQeaJyq-FTbucH5PXhGqHoTOhn_hrzsNNJ8bI_nP7xopoZd3EC1mm2H1krl95Ot213wxIc4zRCoBUTzrHd8HePPOvi1frQYGkuW5_DYfzyBeHGjjstDbXPmsh-a-QNdwW27jy7DkVjTc/hls/index.m3u8
-#EXTINF:-1 tvg-id="2041026135" tvg-name="TRT 1 (6)" group-title="Turkey",TRT 1 (6)
-https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/PykaeOTyWrw2r00gR8r9YZc2aqgOl2OTZ7f14l5g1wXzsZk44wba35t5V_J-L1MOJISv8IccLNARQOOH5UDJVwPwwqRbWK92v6-BWwKJrJbnMAeDOYDH0DLcqzTvp0lN-ab3isrvUjfhX_78UBIT0TsdBk6uYJx6apSz_vTv6-wVXw_Bke-zh232nJgXcUs3RkoJyGc-2SkMOOK9DxklDEfQZUrMfKqbCO1xFt9qR30lefArFaW6F_PrlyEO2l-y/hls/index.m3u8
-#EXTINF:-1 tvg-id="115261333" tvg-name="TRT 1 (7)" group-title="Turkey",TRT 1 (7)
-http://31.43.191.202:8008/sunshine/X6UOZVtaKWmd_3NvSIuDy9Xqz-FEPpWcAfZ-fl6TmJjDJkgj5B33lMEEqwVMlZuBBNTphQBcZ4A2RW_yy7VPcht2klP0igEDhtSDof6UL6ZGkOVrinfg6r7J4etHouhPMvdggDdHDZTcEQf6BaItmKoMcxt7phf2h8gkCCA6-Y2JZpIfaRCHAd0r9voW5Wy_l41d2a-OruoMM8OzR2DPCACM79o4dYKB-3mwrZyN6ff0WB20oIQgUplVsRjOu8Yf/hls/index.m3u8
-#EXTINF:-1 tvg-id="3059837792" tvg-name="TRT 1 4K (1)" group-title="Turkey",TRT 1 4K (1)
-http://31.43.191.140:8008/sunshine/KzUxmxuxJQ3dW-ufb_I0tKvC99icPehawSfHJuMcGvQm6VLY6IQ3jf-U0t-hVm4nrAMJVKQVKFtWfPCa-QJktTjpFp1CiXNeFGO603v82E6wxBljSgeVA-EvFXzz6_jbFqkwQ1n6_BTexnFsZyWGRYTqZc-l4sSeyykm5n90M8aztweU-FSFavtpHtGyr-5pwKC4DXq6lkPkj4euS02SPtrwpSx5RR3bQI4287IFp_Ke53_F5atuNoPtEDay4fiw/hls/index.m3u8
-#EXTINF:-1 tvg-id="406666682" tvg-name="TRT 1 FHD (1)" group-title="Turkey",TRT 1 FHD (1)
-https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/QUrXWa9O-_c-rew0dqevg3kbzm0C0YVk2VpMPL_N3eJXNkCSgD0OfTY4cPR5EQWnQKZD1bEvIM_FZAEVUG5A36I-kFIJjZ9kxaQ8uua7Oahq_IKyH4U2-TEw5H2bPXgHnvNaNa_4dUu7Y2dc9hHUeT6jc6XIh8dHa2k3scWMkYDb15jys-JD4FFbGLGA05u-SZq50pHEdlY7Mqe5-CrKX6clPv7shr9NZZzRzUHO6pF_sLPpGgaYdZauXltTvncx/hls/index.m3u8
-#EXTINF:-1 tvg-id="1221669131" tvg-name="TRT 1 HD (1)" group-title="Turkey",TRT 1 HD (1)
-http://138.226.249.33:8008/sunshine/IxCSETcj_8bxoy2F4oruq8EOpG_095j-apVj2Y-env1fe2nAlo-sLEYbGyT6XrqzjJBjsoBrePmh4IRgfcTdpddK3lmTC2nmny9GwA-UL_7sn4jR4AiIm69MNSyJtYukiLDBH-clOUAFzC-eBIV9terVvGNpl7Vv3-8iYl7RoGK61DnNHhmg0pF5z-XMM41DPU09tdIhcBSjHIPnDE4OHnLQIoUZTcZ3puq5gZsna97UceQA8FWZoZLxYutB6qhX/hls/index.m3u8
-#EXTINF:-1 tvg-id="194373112" tvg-name="TRT 1 HEVC (1)" group-title="Turkey",TRT 1 HEVC (1)
-http://109.205.187.150:8008/sunshine/GTGKNKnLZixjOZSzyJtHjX8PULwKumOX3lrxJYReJsC79uu3oRMPw-aQ9PL4X5gg3tmtwEdW5EbgvNkuFhZkxwnC0YmJI4C2dBxFLv3cLwSlSIqWsCZ4qbLBZEfTzvoQCogOsFhdy6Mhaj0PHnVlVArzcYI-bzHJZgQEhSSOGZGpGipicDaCwQx-1Y0gW3s0VuKonJCYJuRXVZNdyBp2pWB_dtm0w3B5pmyCuidb216FGbSkMMS8zdCllBbpSZTI/hls/index.m3u8
-#EXTINF:-1 tvg-id="2346924541" tvg-name="TRT 1 RAW (1)" group-title="Turkey",TRT 1 RAW (1)
-http://109.205.187.150:8008/sunshine/6uelUl57xH4gh8-bUNtTIj1RGfoyg5uNRRBN-Q3BCQIJLbRsI1INW2oXCgyrrCkMmKNtnn9WcXGQQtJo2ltQNoZ7BecilRamMe1X6IElkTmCHJwEppxAi3YuRnCCRGTHpeyPux-yn6WbstXHUzeiH1ym-9f9ymQh_eqdGFft6e84fWg3t145Gf1fAkJS_VtzW0Rj0glVbml4hwTP5qY6O0M_WSanmIDpBSKAA5hIEAS4-1Xl-wHQLuYUvTmT_yk2/hls/index.m3u8
-#EXTINF:-1 tvg-id="566281043" tvg-name="TRT 1 SD (1)" group-title="Turkey",TRT 1 SD (1)
-http://31.43.191.154:8008/sunshine/knosJIuvYNU0YR6GSDEepRmnZhcmSCDnJ5yPvVWvWEPtZDaOZwErDviBQ8jmOK4BzG2CFGG9nNqIpMQz6K-K2YTWCmqs8mL6ik80LpFSDjcurMuLwi7GSdqELZ6x3DC7vd1AxpngUjlYGh54sw8JD_C-FzTwvdvLgLNLu7PSulMQb_r83YECt_xdjxacv5TAwy2ANqZS8eh7mtamYfVBV2W5pVkVa6NkXPVCQ070XLGQg_vE4ZG9TTwii9VRXwKS/hls/index.m3u8
+#EXTINF:-1 tvg-id="atv.tr" tvg-name="4K TR: ATV HD (1)" group-title="Turkey - Geil",4K TR: ATV HD (1)
+https://tv-kopru.ytuncel2007.workers.dev/geil/2325261286
+#EXTINF:-1 tvg-id="kanald.tr" tvg-name="4K TR: KANAL D HD (1)" group-title="Turkey - Geil",4K TR: KANAL D HD (1)
+https://tv-kopru.ytuncel2007.workers.dev/geil/1677679684
+#EXTINF:-1 tvg-id="24.tr" tvg-name="4K TR: NOW HD (1)" group-title="Turkey - Geil",4K TR: NOW HD (1)
+https://tv-kopru.ytuncel2007.workers.dev/geil/2578197593
+#EXTINF:-1 tvg-id="showtv.tr" tvg-name="4K TR: SHOW TV HD (1)" group-title="Turkey - Geil",4K TR: SHOW TV HD (1)
+https://tv-kopru.ytuncel2007.workers.dev/geil/879588960
+#EXTINF:-1 tvg-id="startv.tr" tvg-name="4K TR: STAR TV HD (1)" group-title="Turkey - Geil",4K TR: STAR TV HD (1)
+https://tv-kopru.ytuncel2007.workers.dev/geil/2192971293
+#EXTINF:-1 tvg-id="trt1.tr" tvg-name="4K TR: TRT 1 HD (1)" group-title="Turkey - Geil",4K TR: TRT 1 HD (1)
+https://tv-kopru.ytuncel2007.workers.dev/geil/1762199258
+#EXTINF:-1 tvg-id="trthaber.tr" tvg-name="4K TR: TRT HABER HD (1)" group-title="Turkey - Geil",4K TR: TRT HABER HD (1)
+https://tv-kopru.ytuncel2007.workers.dev/geil/603651638
+#EXTINF:-1 tvg-id="trtspor.tr" tvg-name="4K TR: TRT SPOR HD (1)" group-title="Turkey - Geil",4K TR: TRT SPOR HD (1)
+https://tv-kopru.ytuncel2007.workers.dev/geil/2262969938
+#EXTINF:-1 tvg-id="360.tr" tvg-name="4K TR: TRT SPOR YILDIZ (1)" group-title="Turkey - Geil",4K TR: TRT SPOR YILDIZ (1)
+https://tv-kopru.ytuncel2007.workers.dev/geil/2750507083
+#EXTINF:-1 tvg-id="ATV.tr" tvg-name="ATV (6)" group-title="Turkey - Geil",ATV (6)
+https://tv-kopru.ytuncel2007.workers.dev/geil/455930425
+#EXTINF:-1 tvg-id="ATV.tr" tvg-name="ATV (7)" group-title="Turkey - Geil",ATV (7)
+https://tv-kopru.ytuncel2007.workers.dev/geil/1255594337
+#EXTINF:-1 tvg-id="ATVAvrupa.tr" tvg-name="ATV AVRUPA (6)" group-title="Turkey - Geil",ATV AVRUPA (6)
+https://tv-kopru.ytuncel2007.workers.dev/geil/3195910351
+#EXTINF:-1 tvg-id="atv.tr" tvg-name="ATV EUROPA (1)" group-title="Turkey - Geil",ATV EUROPA (1)
+https://tv-kopru.ytuncel2007.workers.dev/geil/90085139
+#EXTINF:-1 tvg-id="ATV.tr" tvg-name="ATV FHD (1)" group-title="Turkey - Geil",ATV FHD (1)
+https://tv-kopru.ytuncel2007.workers.dev/geil/2861010641
+#EXTINF:-1 tvg-id="ATV.tr" tvg-name="ATV HD (1)" group-title="Turkey - Geil",ATV HD (1)
+https://tv-kopru.ytuncel2007.workers.dev/geil/1332310706
+#EXTINF:-1 tvg-id="ATV.tr" tvg-name="ATV HD (H265) (1)" group-title="Turkey - Geil",ATV HD (H265) (1)
+https://tv-kopru.ytuncel2007.workers.dev/geil/129909794
+#EXTINF:-1 tvg-id="ATV.tr" tvg-name="ATV HEVC (1)" group-title="Turkey - Geil",ATV HEVC (1)
+https://tv-kopru.ytuncel2007.workers.dev/geil/3511150491
+#EXTINF:-1 tvg-id="ATV.tr" tvg-name="ATV RAW (1)" group-title="Turkey - Geil",ATV RAW (1)
+https://tv-kopru.ytuncel2007.workers.dev/geil/962169494
+#EXTINF:-1 tvg-id="ATV.tr" tvg-name="ATV SD (1)" group-title="Turkey - Geil",ATV SD (1)
+https://tv-kopru.ytuncel2007.workers.dev/geil/645431530
+#EXTINF:-1 tvg-id="beINMoviesStars.tr" tvg-name="BEIN MOVIES STARS (6)" group-title="Turkey - Geil",BEIN MOVIES STARS (6)
+https://tv-kopru.ytuncel2007.workers.dev/geil/2500913164
+#EXTINF:-1 tvg-id="EuroStar.tr" tvg-name="EURO STAR (1)" group-title="Turkey - Geil",EURO STAR (1)
+https://tv-kopru.ytuncel2007.workers.dev/geil/1827094680
+#EXTINF:-1 tvg-id="EuroStar.tr" tvg-name="EURO STAR (7)" group-title="Turkey - Geil",EURO STAR (7)
+https://tv-kopru.ytuncel2007.workers.dev/geil/3814521935
+#EXTINF:-1 tvg-id="EuroStar.tr" tvg-name="EUROSTAR (6)" group-title="Turkey - Geil",EUROSTAR (6)
+https://tv-kopru.ytuncel2007.workers.dev/geil/2147614081
+#EXTINF:-1 tvg-id="KanalD.tr" tvg-name="KANAL D (6)" group-title="Turkey - Geil",KANAL D (6)
+https://tv-kopru.ytuncel2007.workers.dev/geil/387232860
+#EXTINF:-1 tvg-id="KanalD.tr" tvg-name="KANAL D (7)" group-title="Turkey - Geil",KANAL D (7)
+https://tv-kopru.ytuncel2007.workers.dev/geil/231583905
+#EXTINF:-1 tvg-id="KanalD.tr" tvg-name="KANAL D FHD (1)" group-title="Turkey - Geil",KANAL D FHD (1)
+https://tv-kopru.ytuncel2007.workers.dev/geil/1781656098
+#EXTINF:-1 tvg-id="KanalD.tr" tvg-name="KANAL D HD (1)" group-title="Turkey - Geil",KANAL D HD (1)
+https://tv-kopru.ytuncel2007.workers.dev/geil/1130441933
+#EXTINF:-1 tvg-id="KanalD.tr" tvg-name="KANAL D HD (H265) (1)" group-title="Turkey - Geil",KANAL D HD (H265) (1)
+https://tv-kopru.ytuncel2007.workers.dev/geil/1371306270
+#EXTINF:-1 tvg-id="KanalD.tr" tvg-name="KANAL D HEVC (1)" group-title="Turkey - Geil",KANAL D HEVC (1)
+https://tv-kopru.ytuncel2007.workers.dev/geil/4113822297
+#EXTINF:-1 tvg-id="KanalD.tr" tvg-name="KANAL D RAW (1)" group-title="Turkey - Geil",KANAL D RAW (1)
+https://tv-kopru.ytuncel2007.workers.dev/geil/4193250917
+#EXTINF:-1 tvg-id="KanalD.tr" tvg-name="KANAL D SD (1)" group-title="Turkey - Geil",KANAL D SD (1)
+https://tv-kopru.ytuncel2007.workers.dev/geil/712040085
+#EXTINF:-1 tvg-id="MaxStarWars.tr" tvg-name="MAX STAR WARS (6)" group-title="Turkey - Geil",MAX STAR WARS (6)
+https://tv-kopru.ytuncel2007.workers.dev/geil/1921170824
+#EXTINF:-1 tvg-id="NOW.tr" tvg-name="NOW (6)" group-title="Turkey - Geil",NOW (6)
+https://tv-kopru.ytuncel2007.workers.dev/geil/3105184056
+#EXTINF:-1 tvg-id="now.tr" tvg-name="NOW TV FHD (1)" group-title="Turkey - Geil",NOW TV FHD (1)
+https://tv-kopru.ytuncel2007.workers.dev/geil/919108696
+#EXTINF:-1 tvg-id="now.tr" tvg-name="NOW TV HD (1)" group-title="Turkey - Geil",NOW TV HD (1)
+https://tv-kopru.ytuncel2007.workers.dev/geil/161305206
+#EXTINF:-1 tvg-id="24.tr" tvg-name="NOW TV HD (H265) (1)" group-title="Turkey - Geil",NOW TV HD (H265) (1)
+https://tv-kopru.ytuncel2007.workers.dev/geil/998968304
+#EXTINF:-1 tvg-id="now.tr" tvg-name="NOW TV HEVC (1)" group-title="Turkey - Geil",NOW TV HEVC (1)
+https://tv-kopru.ytuncel2007.workers.dev/geil/1170183149
+#EXTINF:-1 tvg-id="now.tr" tvg-name="NOW TV RAW (1)" group-title="Turkey - Geil",NOW TV RAW (1)
+https://tv-kopru.ytuncel2007.workers.dev/geil/2769713183
+#EXTINF:-1 tvg-id="now.tr" tvg-name="NOW TV SD (1)" group-title="Turkey - Geil",NOW TV SD (1)
+https://tv-kopru.ytuncel2007.workers.dev/geil/1619828782
+#EXTINF:-1 tvg-id="showtv.tr" tvg-name="SHOW HD (H265) (1)" group-title="Turkey - Geil",SHOW HD (H265) (1)
+https://tv-kopru.ytuncel2007.workers.dev/geil/3537232978
+#EXTINF:-1 tvg-id="ShowMax.tr" tvg-name="SHOW MAX (6)" group-title="Turkey - Geil",SHOW MAX (6)
+https://tv-kopru.ytuncel2007.workers.dev/geil/1495761327
+#EXTINF:-1 tvg-id="ShowMax.tr" tvg-name="SHOW MAX (7)" group-title="Turkey - Geil",SHOW MAX (7)
+https://tv-kopru.ytuncel2007.workers.dev/geil/2196278652
+#EXTINF:-1 tvg-id="ShowRadyo.tr" tvg-name="SHOW RADYO (1)" group-title="Turkey - Geil",SHOW RADYO (1)
+https://tv-kopru.ytuncel2007.workers.dev/geil/3509899144
+#EXTINF:-1 tvg-id="ShowRadyoTRkEPop.tr" tvg-name="SHOW RADYO T RK E POP (1)" group-title="Turkey - Geil",SHOW RADYO T RK E POP (1)
+https://tv-kopru.ytuncel2007.workers.dev/geil/1252306835
+#EXTINF:-1 tvg-id="showtv.tr" tvg-name="SHOW T RK EUROPA (1)" group-title="Turkey - Geil",SHOW T RK EUROPA (1)
+https://tv-kopru.ytuncel2007.workers.dev/geil/605929821
+#EXTINF:-1 tvg-id="ShowTurk.tr" tvg-name="SHOW TURK (6)" group-title="Turkey - Geil",SHOW TURK (6)
+https://tv-kopru.ytuncel2007.workers.dev/geil/2009772533
+#EXTINF:-1 tvg-id="ShowTurk.tr" tvg-name="SHOW TURK (7)" group-title="Turkey - Geil",SHOW TURK (7)
+https://tv-kopru.ytuncel2007.workers.dev/geil/1880270561
+#EXTINF:-1 tvg-id="ShowTV.tr" tvg-name="SHOW TV (6)" group-title="Turkey - Geil",SHOW TV (6)
+https://tv-kopru.ytuncel2007.workers.dev/geil/2485009235
+#EXTINF:-1 tvg-id="ShowTV.tr" tvg-name="SHOW TV (7)" group-title="Turkey - Geil",SHOW TV (7)
+https://tv-kopru.ytuncel2007.workers.dev/geil/2395422638
+#EXTINF:-1 tvg-id="ShowTV.tr" tvg-name="SHOW TV FHD (1)" group-title="Turkey - Geil",SHOW TV FHD (1)
+https://tv-kopru.ytuncel2007.workers.dev/geil/1449499865
+#EXTINF:-1 tvg-id="ShowTV.tr" tvg-name="SHOW TV HD (1)" group-title="Turkey - Geil",SHOW TV HD (1)
+https://tv-kopru.ytuncel2007.workers.dev/geil/351471337
+#EXTINF:-1 tvg-id="ShowTV.tr" tvg-name="SHOW TV HEVC (1)" group-title="Turkey - Geil",SHOW TV HEVC (1)
+https://tv-kopru.ytuncel2007.workers.dev/geil/3747646907
+#EXTINF:-1 tvg-id="ShowTV.tr" tvg-name="SHOW TV RAW (1)" group-title="Turkey - Geil",SHOW TV RAW (1)
+https://tv-kopru.ytuncel2007.workers.dev/geil/3317405854
+#EXTINF:-1 tvg-id="ShowMax.tr" tvg-name="SHOWMAX (1)" group-title="Turkey - Geil",SHOWMAX (1)
+https://tv-kopru.ytuncel2007.workers.dev/geil/1197572527
+#EXTINF:-1 tvg-id="startv.tr" tvg-name="STAR HD (H265) (1)" group-title="Turkey - Geil",STAR HD (H265) (1)
+https://tv-kopru.ytuncel2007.workers.dev/geil/1134124382
+#EXTINF:-1 tvg-id="startv.tr" tvg-name="STAR HD SD (1)" group-title="Turkey - Geil",STAR HD SD (1)
+https://tv-kopru.ytuncel2007.workers.dev/geil/3209892863
+#EXTINF:-1 tvg-id="StarTV.tr" tvg-name="STAR TV (6)" group-title="Turkey - Geil",STAR TV (6)
+https://tv-kopru.ytuncel2007.workers.dev/geil/699305923
+#EXTINF:-1 tvg-id="StarTV.tr" tvg-name="STAR TV (7)" group-title="Turkey - Geil",STAR TV (7)
+https://tv-kopru.ytuncel2007.workers.dev/geil/863472446
+#EXTINF:-1 tvg-id="StarTV.tr" tvg-name="STAR TV FHD (1)" group-title="Turkey - Geil",STAR TV FHD (1)
+https://tv-kopru.ytuncel2007.workers.dev/geil/2020035128
+#EXTINF:-1 tvg-id="StarTV.tr" tvg-name="STAR TV HD (1)" group-title="Turkey - Geil",STAR TV HD (1)
+https://tv-kopru.ytuncel2007.workers.dev/geil/2720556692
+#EXTINF:-1 tvg-id="StarTV.tr" tvg-name="STAR TV HEVC (1)" group-title="Turkey - Geil",STAR TV HEVC (1)
+https://tv-kopru.ytuncel2007.workers.dev/geil/138632579
+#EXTINF:-1 tvg-id="StarTV.tr" tvg-name="STAR TV RAW (1)" group-title="Turkey - Geil",STAR TV RAW (1)
+https://tv-kopru.ytuncel2007.workers.dev/geil/3954790015
+#EXTINF:-1 tvg-id="TRT1.tr" tvg-name="TRT 1 (6)" group-title="Turkey - Geil",TRT 1 (6)
+https://tv-kopru.ytuncel2007.workers.dev/geil/2041026135
+#EXTINF:-1 tvg-id="TRT1.tr" tvg-name="TRT 1 (7)" group-title="Turkey - Geil",TRT 1 (7)
+https://tv-kopru.ytuncel2007.workers.dev/geil/115261333
+#EXTINF:-1 tvg-id="TRT1.tr" tvg-name="TRT 1 4K (1)" group-title="Turkey - Geil",TRT 1 4K (1)
+https://tv-kopru.ytuncel2007.workers.dev/geil/3059837792
+#EXTINF:-1 tvg-id="TRT1.tr" tvg-name="TRT 1 FHD (1)" group-title="Turkey - Geil",TRT 1 FHD (1)
+https://tv-kopru.ytuncel2007.workers.dev/geil/406666682
+#EXTINF:-1 tvg-id="TRT1.tr" tvg-name="TRT 1 HD (1)" group-title="Turkey - Geil",TRT 1 HD (1)
+https://tv-kopru.ytuncel2007.workers.dev/geil/1221669131
+#EXTINF:-1 tvg-id="TRT1.tr" tvg-name="TRT 1 HEVC (1)" group-title="Turkey - Geil",TRT 1 HEVC (1)
+https://tv-kopru.ytuncel2007.workers.dev/geil/194373112
+#EXTINF:-1 tvg-id="TRT1.tr" tvg-name="TRT 1 RAW (1)" group-title="Turkey - Geil",TRT 1 RAW (1)
+https://tv-kopru.ytuncel2007.workers.dev/geil/2346924541
+#EXTINF:-1 tvg-id="TRT1.tr" tvg-name="TRT 1 SD (1)" group-title="Turkey - Geil",TRT 1 SD (1)
+https://tv-kopru.ytuncel2007.workers.dev/geil/566281043
+#EXTINF:-1 tvg-id="TRTHaber.tr" tvg-name="TRT HABER (6)" group-title="Turkey - Geil",TRT HABER (6)
+https://tv-kopru.ytuncel2007.workers.dev/geil/2003703357
+#EXTINF:-1 tvg-id="TRTHaber.tr" tvg-name="TRT HABER (7)" group-title="Turkey - Geil",TRT HABER (7)
+https://tv-kopru.ytuncel2007.workers.dev/geil/1890976041
+#EXTINF:-1 tvg-id="TRTHaber.tr" tvg-name="TRT HABER HD (1)" group-title="Turkey - Geil",TRT HABER HD (1)
+https://tv-kopru.ytuncel2007.workers.dev/geil/2579401878
+#EXTINF:-1 tvg-id="TRTHaber.tr" tvg-name="TRT HABER HEVC (1)" group-title="Turkey - Geil",TRT HABER HEVC (1)
+https://tv-kopru.ytuncel2007.workers.dev/geil/2057965553
+#EXTINF:-1 tvg-id="TRTHaber.tr" tvg-name="TRT HABER RAW (1)" group-title="Turkey - Geil",TRT HABER RAW (1)
+https://tv-kopru.ytuncel2007.workers.dev/geil/93108665
+#EXTINF:-1 tvg-id="TRTSpor.tr" tvg-name="TRT SPOR (6)" group-title="Turkey - Geil",TRT SPOR (6)
+https://tv-kopru.ytuncel2007.workers.dev/geil/2114335424
+#EXTINF:-1 tvg-id="TRTSpor.tr" tvg-name="TRT SPOR (7)" group-title="Turkey - Geil",TRT SPOR (7)
+https://tv-kopru.ytuncel2007.workers.dev/geil/2781429267
+#EXTINF:-1 tvg-id="TrtSpor2.tr" tvg-name="TRT SPOR 2 HD (7)" group-title="Turkey - Geil",TRT SPOR 2 HD (7)
+https://tv-kopru.ytuncel2007.workers.dev/geil/3650641237
+#EXTINF:-1 tvg-id="TRTSpor.tr" tvg-name="TRT SPOR FHD (1)" group-title="Turkey - Geil",TRT SPOR FHD (1)
+https://tv-kopru.ytuncel2007.workers.dev/geil/2952828245
+#EXTINF:-1 tvg-id="TRTSpor.tr" tvg-name="TRT SPOR HD (1)" group-title="Turkey - Geil",TRT SPOR HD (1)
+https://tv-kopru.ytuncel2007.workers.dev/geil/312904614
+#EXTINF:-1 tvg-id="TRTSpor.tr" tvg-name="TRT SPOR RAW (1)" group-title="Turkey - Geil",TRT SPOR RAW (1)
+https://tv-kopru.ytuncel2007.workers.dev/geil/601788690
+#EXTINF:-1 tvg-id="TRTSporYildiz.tr" tvg-name="TRT SPOR YILDIZ (6)" group-title="Turkey - Geil",TRT SPOR YILDIZ (6)
+https://tv-kopru.ytuncel2007.workers.dev/geil/93054202
+#EXTINF:-1 tvg-id="TRTSporYildiz.tr" tvg-name="TRT SPOR YILDIZ (7)" group-title="Turkey - Geil",TRT SPOR YILDIZ (7)
+https://tv-kopru.ytuncel2007.workers.dev/geil/2081577417
+#EXTINF:-1 tvg-id="TRTSporYildiz.tr" tvg-name="TRT SPOR YILDIZ HD (1)" group-title="Turkey - Geil",TRT SPOR YILDIZ HD (1)
+https://tv-kopru.ytuncel2007.workers.dev/geil/1423845809
+#EXTINF:-1 tvg-id="TRTSporYildiz.tr" tvg-name="TRT SPOR YILDIZ HEVC (1)" group-title="Turkey - Geil",TRT SPOR YILDIZ HEVC (1)
+https://tv-kopru.ytuncel2007.workers.dev/geil/114501523
+#EXTINF:-1 tvg-id="TRTSporYildiz.tr" tvg-name="TRT SPOR YILDIZ RAW (1)" group-title="Turkey - Geil",TRT SPOR YILDIZ RAW (1)
+https://tv-kopru.ytuncel2007.workers.dev/geil/2689297527
+#EXTINF:-1 tvg-id="ATV.tr@SD" tvg-name="ATV (Turkiye) (1080p)" tvg-logo="https://i.imgur.com/HyVUwFC.png" group-title="Turkey - IPTV-Org",ATV (Turkiye) (1080p)
+https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/atv/atv_1080p.m3u8
+#EXTINF:-1 tvg-id="ATVAlanya.tr@SD" tvg-name="ATV Alanya (1080p)" tvg-logo="https://i.imgur.com/bUwarR0.png" group-title="Turkey - IPTV-Org",ATV Alanya (1080p)
+https://cdn-alanyatv.yayin.com.tr/alanyatv/alanyatv/playlist.m3u8
+#EXTINF:-1 tvg-id="EuroStar.tr@SD" tvg-name="EuroStar (1080p)" tvg-logo="https://i.imgur.com/kb165Ot.png" group-title="Turkey - IPTV-Org",EuroStar (1080p)
+https://parsa-tv.ya267961.workers.dev/Euro-Star
+#EXTINF:-1 tvg-id="KanalD.tr@SD" tvg-name="Kanal D (Turkiye) (1080p)" tvg-logo="https://i.imgur.com/9o1atM6.png" group-title="Turkey - IPTV-Org",Kanal D (Turkiye) (1080p)
+https://demiroren.daioncdn.net/kanald/kanald.m3u8?app=kanald_web&ce=3
+#EXTINF:-1 tvg-id="NOW.tr@SD" tvg-name="NOW (720p)" tvg-logo="https://i.imgur.com/5EYjWK7.png" group-title="Turkey - IPTV-Org",NOW (720p)
+https://now-tv-m3u8.onrender.com/stream/nowtv.m3u8
+#EXTINF:-1 tvg-id="ShowTurk.tr@SD" tvg-name="Show Turk (1080p)" tvg-logo="https://i.imgur.com/fdZpGDj.png" group-title="Turkey - IPTV-Org",Show Turk (1080p)
+https://rmtftbjlne.turknet.ercdn.net/bpeytmnqyp/showturk/showturk.m3u8
+#EXTINF:-1 tvg-id="ShowTV.tr@SD" tvg-name="Show TV (1080p) [Geo-blocked]" tvg-logo="https://i.imgur.com/1l7SCCu.png" group-title="Turkey - IPTV-Org",Show TV (1080p) [Geo-blocked]
+https://rmtftbjlne.turknet.ercdn.net/bpeytmnqyp/showtv/showtv_1080p.m3u8
+#EXTINF:-1 tvg-id="StarTV.tr@SD" tvg-name="Star TV (Turkiye) (720p)" tvg-logo="https://i.imgur.com/9O3DHRB.png" group-title="Turkey - IPTV-Org",Star TV (Turkiye) (720p)
+https://dogus.daioncdn.net/startv/startv_720p.m3u8?app=a20ac41e-bdc3-4aa1-934d-26b484480ac9&ce=3&sid=8l4w3lst4co5
+#EXTINF:-1 tvg-id="TRT1.tr@HD" tvg-name="TRT 1 (1440p)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/85/TRT_1_logo_%282021-%29.svg/960px-TRT_1_logo_%282021-%29.svg.png" group-title="Turkey - IPTV-Org",TRT 1 (1440p)
+https://tv-trt1.medya.trt.com.tr/master.m3u8
+#EXTINF:-1 tvg-id="TRTHaber.tr@SD" tvg-name="TRT Haber (720p)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/72/TRT_Haber_Eyl%C3%BCl_2020_Logo.svg/960px-TRT_Haber_Eyl%C3%BCl_2020_Logo.svg.png" group-title="Turkey - IPTV-Org",TRT Haber (720p)
+https://tv-trthaber.medya.trt.com.tr/master.m3u8
+#EXTINF:-1 tvg-id="TRTSpor.tr@SD" tvg-name="TRT Spor (1440p) [Geo-blocked]" tvg-logo="https://i.imgur.com/6tv0zxh.png" group-title="Turkey - IPTV-Org",TRT Spor (1440p) [Geo-blocked]
+https://tv-trtspor1.medya.trt.com.tr/master.m3u8
+#EXTINF:-1 tvg-id="TRTSporYildiz.tr@SD" tvg-name="TRT Spor Yildiz (1440p) [Geo-blocked]" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/TRT_Spor_Y%C4%B1ld%C4%B1z_Logo.svg/960px-TRT_Spor_Y%C4%B1ld%C4%B1z_Logo.svg.png" group-title="Turkey - IPTV-Org",TRT Spor Yildiz (1440p) [Geo-blocked]
+https://trt.daioncdn.net/trtspor-yildiz/master.m3u8?app=web&platform=trtspor
+#EXTINF:-1 tvg-id="TRT1.tr" tvg-name="TRT 1" tvg-logo="https://i.imgur.com/j786OLG.png" group-title="Turkey - Free-TV",TRT 1
+https://tv-trt1.medya.trt.com.tr/master.m3u8
+#EXTINF:-1 tvg-id="TRTHaber.tr" tvg-name="TRT Haber" tvg-logo="https://i.imgur.com/OVfo8Ab.png" group-title="Turkey - Free-TV",TRT Haber
+https://tv-trthaber.medya.trt.com.tr/master.m3u8
+#EXTINF:-1 tvg-id="TRTSpor.tr" tvg-name="TRT Spor Ⓖ" tvg-logo="https://i.imgur.com/N2wGZyf.png" group-title="Turkey - Free-TV",TRT Spor Ⓖ
+https://tv-trtspor1.medya.trt.com.tr/master.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="TRT Spor 2 Ⓖ" tvg-logo="https://i.imgur.com/ysKteM8.png" group-title="Turkey - Free-TV",TRT Spor 2 Ⓖ
+https://tv-trtspor2.medya.trt.com.tr/master.m3u8
